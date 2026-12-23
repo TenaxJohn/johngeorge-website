@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>~*~ John George's Homepage ~*~ UNDER CONSTRUCTION</title>
+<meta name="description" content="John George's homepage is under construction. Please come back soon!">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l8 8-8 8-8-8z' fill='%23fc0'/%3E%3Cpath d='M7 4h2v5H7zM7 10h2v2H7z'/%3E%3C/svg%3E">
+<style>
+  body {
+    margin: 0;
+    padding: 12px 8px 40px;
+    color: #fff;
+    font: 16px/1.4 "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+    text-align: center;
+    background: #000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' shape-rendering='crispEdges'%3E%3Crect width='160' height='160' fill='%23000014'/%3E%3Cg fill='%23fff'%3E%3Cpath d='M12 20h2v2h-2zM70 8h1v1h-1zM130 34h2v2h-2zM44 62h1v1h-1zM98 76h1v1h-1zM20 110h1v1h-1zM150 100h1v1h-1zM62 142h2v2h-2zM112 128h1v1h-1z'/%3E%3C/g%3E%3Cpath d='M84 44h1v5h-1zM82 46h5v1h-5z' fill='%23ff6'/%3E%3Cpath d='M34 132h1v5h-1zM32 134h5v1h-5z' fill='%236ff'/%3E%3Cpath d='M138 146h2v2h-2zM8 72h2v2H8z' fill='%23f9f'/%3E%3C/svg%3E");
+  }
+  a { color: #0ff; }
+  a:visited { color: #f6f; }
+  a:hover { color: #ff0; }
+
+  .page { width: 100%; max-width: 660px; margin: 0 auto; }
+
+  h1 {
+    margin: 14px 0 4px;
+    font: bold clamp(30px, 8vw, 52px)/1.1 Impact, "Arial Black", sans-serif;
+    color: #ff0;
+    text-shadow: 2px 2px 0 #f00, 4px 4px 0 #900;
+  }
+  h2 { margin: 6px 0; color: #0f0; font-size: 24px; }
+
+  .stripes {
+    height: 26px;
+    border: 2px solid #000;
+    outline: 1px solid #fc0;
+    background: repeating-linear-gradient(-45deg, #fc0 0 18px, #000 18px 36px);
+    background-size: 50.91px 100%;
+    animation: slide 1.4s steps(12) infinite;
+  }
+  @keyframes slide { to { background-position: 50.91px 0; } }
+
+  .marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 10px 0;
+    padding: 4px 0;
+    background: #00f;
+    color: #ff0;
+    font-weight: bold;
+    border: 2px ridge #99f;
+  }
+  .marquee span { display: inline-block; padding-left: 100%; animation: scroll 20s linear infinite; }
+  @keyframes scroll { to { transform: translateX(-100%); } }
+
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { visibility: hidden; } }
+
+  .signs { display: flex; justify-content: center; align-items: center; gap: 20px; margin: 16px 0; }
+  .signs svg { display: block; }
+  .digger { width: 170px; height: 170px; }
+  .light { width: 48px; height: 72px; }
+  .light .on { animation: blink .8s steps(1) infinite; }
+  .light.alt .on { animation-delay: -.4s; }
+  .arm { transform-origin: 46px 46px; animation: dig .8s steps(1) infinite; }
+  @keyframes dig { 50% { transform: rotate(-14deg); } }
+
+  .box {
+    margin: 16px 0;
+    padding: 12px 16px;
+    background: #c0c0c0;
+    color: #000;
+    border: 4px outset #eee;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+  }
+  .box h2 { color: #000080; }
+  .box ul { display: inline-block; margin: 4px 0; padding-left: 24px; text-align: left; }
+  .new { padding: 0 4px; background: #f00; color: #ff0; font: bold 12px Arial, sans-serif; }
+
+  .progress { max-width: 400px; height: 24px; margin: 8px auto; padding: 2px; background: #fff; border: 2px inset #eee; text-align: left; }
+  .progress div { width: 13%; height: 100%; background: repeating-linear-gradient(90deg, #000080 0 12px, #fff 12px 14px); }
+
+  hr.rainbow { height: 5px; margin: 20px 0; border: 0; background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, magenta, red); }
+
+  button {
+    padding: 5px 14px;
+    background: #c0c0c0;
+    color: #000;
+    border: 3px outset #eee;
+    font: 14px "MS Sans Serif", Geneva, Arial, sans-serif;
+    cursor: pointer;
+  }
+  button:active { border-style: inset; }
+
+  .counter { display: inline-flex; padding: 3px; border: 3px ridge #999; background: #333; }
+  .counter b { width: 20px; margin: 1px; background: #000; color: #0f0; font: bold 24px/30px "Courier New", monospace; }
+
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 16px 0; }
+  .badge {
+    box-sizing: border-box;
+    width: 88px; height: 31px;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px outset #ccc;
+    font: bold 10px/1.1 Verdana, Geneva, sans-serif;
+  }
+  .small { font-size: 13px; }
+
+  @media (max-width: 420px) {
+    .signs { gap: 8px; }
+    .light { width: 36px; height: 54px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, .light .on { animation: none !important; }
+    .marquee { white-space: normal; }
+    .marquee span { padding: 0 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="stripes"></div>
+
+  <h1>John George's Homepage</h1>
+  <div>~*~ Welcome to my little corner of the World Wide Web ~*~</div>
+
+  <div class="marquee"><span>*** WELCOME, SURFER!!! *** This site is UNDER CONSTRUCTION *** Pardon the dust *** Bookmark this page (Ctrl+D) and come back soon!!! ***</span></div>
+
+  <div class="signs">
+    <svg class="light" viewBox="0 0 16 24" shape-rendering="crispEdges" aria-hidden="true">
+      <path d="M4 1h8v2h2v8h-2v2H4v-2H2V3h2z" fill="#960"/>
+      <path class="on" d="M4 1h8v2h2v8h-2v2H4v-2H2V3h2z" fill="#fc0"/>
+      <path class="on" d="M5 3h3v3H5z" fill="#ffc"/>
+      <path d="M5 13h6v2H5z" fill="#888"/><path d="M1 15h14v8H1z" fill="#f60"/><path d="M1 18h14v2H1z" fill="#fff"/>
+    </svg>
+
+    <svg class="digger" viewBox="0 0 100 100" role="img" aria-label="Under construction road sign: a person digging">
+      <path d="M50 2L98 50 50 98 2 50z" fill="#fc0" stroke="#000" stroke-width="2"/>
+      <path d="M50 8L92 50 50 92 8 50z" fill="none" stroke="#000" stroke-width="2"/>
+      <circle cx="49" cy="27" r="6"/>
+      <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M44 38L37 54" stroke-width="10"/>
+        <path d="M37 55L46 63 43 75M36 55L31 65 26 73" stroke-width="5"/>
+        <g class="arm">
+          <path d="M45 38L54 47 60 50" stroke-width="4"/>
+          <path d="M46 43L69 62" stroke-width="2.5"/>
+          <path d="M67 58L74 67 66 65z" fill="#000" stroke-width="2"/>
+        </g>
+      </g>
+      <path d="M59 76q9-15 18-3l-3 3z"/>
+    </svg>
+
+    <svg class="light alt" viewBox="0 0 16 24" shape-rendering="crispEdges" aria-hidden="true">
+      <path d="M4 1h8v2h2v8h-2v2H4v-2H2V3h2z" fill="#960"/>
+      <path class="on" d="M4 1h8v2h2v8h-2v2H4v-2H2V3h2z" fill="#fc0"/>
+      <path class="on" d="M5 3h3v3H5z" fill="#ffc"/>
+      <path d="M5 13h6v2H5z" fill="#888"/><path d="M1 15h14v8H1z" fill="#f60"/><path d="M1 18h14v2H1z" fill="#fff"/>
+    </svg>
+  </div>
+
+  <h2 class="blink">!!! UNDER CONSTRUCTION !!!</h2>
+  <div>Sorry, this page isn't finished yet. My webmaster (me) is working on it!</div>
+
+  <div class="box">
+    <h2>Site Progress</h2>
+    <div class="progress" role="progressbar" aria-label="Site progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="13"><div></div></div>
+    <div>13% complete (estimated time left: 56k years)</div>
+  </div>
+
+  <div class="box">
+    <h2>Coming Soon!</h2>
+    <ul>
+      <li>About Me <span class="new">NEW!</span></li>
+      <li>My Projects</li>
+      <li>Cool Links</li>
+      <li>Guestbook</li>
+      <li>Even more animated GIFs <span class="new">HOT!</span></li>
+    </ul>
+  </div>
+
+  <button id="music" type="button" aria-pressed="false">&#9835; Play background MIDI</button>
+
+  <hr class="rainbow">
+
+  <div>You are visitor number</div>
+  <div class="counter" id="counter" role="img" aria-label="Visitor counter"></div>
+
+  <div class="badges">
+    <div class="badge" style="background:#008080;color:#fff">BEST VIEWED IN 800x600</div>
+    <div class="badge" style="background:#000;color:#0f0">MADE WITH NOTEPAD</div>
+    <div class="badge" style="background:#fc0;color:#000">256 COLORS!</div>
+    <div class="badge" style="background:#800080;color:#fff">Y2K READY</div>
+    <div class="badge" style="background:#fff;color:#00f">HTML 3.2 INSIDE</div>
+  </div>
+
+  <div class="small">Last updated: a long, long time ago<br>&copy; John George. All rights reserved.</div>
+  <br>
+  <div class="stripes"></div>
+</div>
+
+<script>
+  // Visitor counter: counts visits from this browser only (no server involved).
+  var visits = 1;
+  try {
+    visits = (parseInt(localStorage.getItem("visits"), 10) || 0) + 1;
+    localStorage.setItem("visits", visits);
+  } catch (e) { /* storage blocked: stay at 1 */ }
+  var counter = document.getElementById("counter");
+  counter.setAttribute("aria-label", "Visitor number " + visits);
+  String(visits).padStart(6, "0").split("").forEach(function (digit) {
+    var b = document.createElement("b");
+    b.textContent = digit;
+    counter.appendChild(b);
+  });
+
+  // Background "MIDI": a short original square-wave loop. Off until clicked.
+  var melody = [72, 76, 79, 76, 74, 77, 81, 77, 71, 74, 79, 74, 72, 76, 79, 84];
+  var bass = [48, 53, 43, 48];
+  var button = document.getElementById("music");
+  var audio = null, timer = null, step = 0;
+
+  function note(midi, length, volume, type) {
+    var osc = audio.createOscillator(), gain = audio.createGain(), now = audio.currentTime;
+    osc.type = type;
+    osc.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
+    gain.gain.setValueAtTime(volume, now);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + length);
+    osc.connect(gain).connect(audio.destination);
+    osc.start(now);
+    osc.stop(now + length);
+  }
+  function tick() {
+    note(melody[step], 0.2, 0.04, "square");
+    if (step % 4 === 0) note(bass[step / 4], 0.7, 0.09, "triangle");
+    step = (step + 1) % melody.length;
+  }
+  button.addEventListener("click", function () {
+    if (timer) {
+      clearInterval(timer);
+      timer = null;
+    } else {
+      audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+      audio.resume();
+      step = 0;
+      tick();
+      timer = setInterval(tick, 190);
+    }
+    button.setAttribute("aria-pressed", String(!!timer));
+    button.textContent = timer ? "\u25A0 Stop background MIDI" : "\u266B Play background MIDI";
+  });
+</script>
+</body>
+</html>
